@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 About World On Fire
+    url: https://world-on-fire.com/about.html
+    about: Methodology, classification and data sources.
+  - name: ☕ Support the project
+    url: https://ko-fi.com/haefx
+    about: Help cover server costs and data updates.

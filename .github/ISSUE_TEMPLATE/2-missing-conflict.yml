@@ -1,0 +1,57 @@
+name: ➕ Missing conflict
+description: Suggest a war or conflict zone that is not on the map.
+title: "[New] <Country / region>"
+labels: ["new-conflict"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        World On Fire shows **ongoing armed conflicts**, classified as *Active War* or *Conflict Zone*. Political tensions without armed violence are out of scope.
+        **Suggestions without a verifiable source will be closed.**
+
+  - type: input
+    id: zone
+    attributes:
+      label: Country / region
+      placeholder: e.g. Northern Mozambique (Cabo Delgado)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: level
+    attributes:
+      label: Suggested classification
+      options:
+        - Active War (sustained, large-scale armed conflict)
+        - Conflict Zone (ongoing armed violence at lower intensity)
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: Parties involved, since when, current situation. Keep it factual.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source(s)
+      description: At least one link to a verifiable source. Social media alone is not accepted.
+      placeholder: |
+        - https://...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing issues and this has not been suggested yet.
+          required: true
+        - label: My report is factual and follows the code of conduct.
+          required: true

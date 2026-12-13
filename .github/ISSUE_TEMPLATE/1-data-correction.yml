@@ -1,0 +1,71 @@
+name: 🐞 Data correction
+description: Report wrong or outdated data for an existing zone.
+title: "[Data] <Country / region>: "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the map accurate. **Reports without a verifiable source will be closed.** See [CONTRIBUTING.md](https://github.com/haefx/world-on-fire/blob/main/CONTRIBUTING.md).
+
+  - type: input
+    id: zone
+    attributes:
+      label: Zone
+      description: Country or region as shown on the map.
+      placeholder: e.g. Sudan
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: What is wrong?
+      options:
+        - Classification (Active War / Conflict Zone)
+        - Casualty or displacement estimate
+        - Dates (start, escalation, ceasefire)
+        - Parties involved
+        - Description text
+        - Zone should be removed (conflict ended or de-escalated)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Currently shown
+      description: What does the site show right now?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed correction
+      description: What should it show instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source(s)
+      description: |
+        At least one link to a verifiable source (ACLED, ICG CrisisWatch, CFR, UCDP, UN OCHA / ReliefWeb, other research institutions or major news agencies). Social media alone is not accepted.
+      placeholder: |
+        - https://...
+        - https://...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing issues and this has not been reported yet.
+          required: true
+        - label: My report is factual and follows the code of conduct.
+          required: true

@@ -1,0 +1,57 @@
+name: 🖥️ Website bug
+description: Something on world-on-fire.com doesn't work or display correctly.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem. Screenshots help a lot.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open world-on-fire.com
+        2. Zoom into …
+        3. Click on …
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: false
+
+  - type: input
+    id: page
+    attributes:
+      label: Page / URL
+      placeholder: https://world-on-fire.com/...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Desktop
+        - Tablet
+        - Mobile
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: e.g. Firefox 133, Safari iOS 18
+    validations:
+      required: true
